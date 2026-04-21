@@ -17,7 +17,6 @@ export default function ProductCard({ product }) {
   };
 
   return (
-    
     <div 
       onClick={handleAddToCart} // 1. Click anywhere on this div to add to cart
       className="bg-white rounded-lg shadow-md overflow-hidden transform hover:scale-105 transition-all duration-300 flex flex-col cursor-pointer group"
